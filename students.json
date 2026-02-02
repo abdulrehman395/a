@@ -1,0 +1,20 @@
+[
+  {
+    "RollNo": "1",
+    "Password": "1",
+    "Name": "Abdul Rehman",
+    "Tests": [
+      { "TestName": "T1", "Physics": 85, "Computer": 90, "English": 78, "Math": 88 , "Bio": 90},
+      { "TestName": "T2", "Physics": 80, "Computer": 85, "English": 82, "Math": 90, "Bio": 80 }
+    ]
+  },
+  {
+    "RollNo": "102",
+    "Password": "pass102",
+    "Name": "Ali Khan",
+    "Tests": [
+      { "TestName": "T1", "Physics": 78, "Computer": 82, "English": 75, "Math": 80 },
+      { "TestName": "T2", "Physics": 85, "Computer": 88, "English": 80, "Math": 87 }
+    ]
+  }
+]
