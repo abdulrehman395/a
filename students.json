@@ -9,8 +9,8 @@
     ]
   },
   {
-    "RollNo": "102",
-    "Password": "pass102",
+    "RollNo": "2",
+    "Password": "2",
     "Name": "Ali Khan",
     "Tests": [
       { "TestName": "T1", "Physics": 78, "Computer": 82, "English": 75, "Math": 80 },
@@ -18,3 +18,4 @@
     ]
   }
 ]
+
